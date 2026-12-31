@@ -1,0 +1,39 @@
+#Python compiled files
+__pycache__/
+*.py[cod]
+
+#Python virtual environments
+.venv/
+venv/
+
+#Environment variables and credentials
+.env
+.env.
+!.env.example
+
+#Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+#Python build artifacts
+build/
+dist/
+*.egg-info/
+
+#macOS system files
+.DS_store
+
+#Ide Configuration
+.vscode/
+.idea/
+
+#Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+#Locally downloaded datasets
+data/raw/
+data/processed/
+
+#Logs
+*.log
